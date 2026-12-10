@@ -27,6 +27,8 @@ python run_report.py --send    # SMTP_HOST, SMTP_USER, SMTP_PASS, MAIL_FROM, MAI
 ```
 Parametreler: `--as-of 2025-06-30` (rapor tarihi), `--esik 0.80` (limit uyarı eşiği).
 
+## Örnek çıktı
+`output/risk_raporu_*.xlsx` (4 sayfa) ve `output/email_onizleme.html`.
 
 ## Varsayımlar
 - Asgari ödeme, ekstre borcunun %20'si kabul edilmiştir.
